@@ -1,0 +1,6 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { AlertTriangle, X } from 'lucide-react';
+export default function ConfirmDialog({ title, description, confirmLabel = 'Confirmar ação', onCancel, onConfirm }) {
+    return _jsx("div", { className: "modal-backdrop confirm-backdrop", role: "presentation", onMouseDown: (event) => { if (event.target === event.currentTarget)
+            onCancel(); }, children: _jsxs("section", { className: "confirm-card", role: "alertdialog", "aria-modal": "true", "aria-labelledby": "confirm-title", children: [_jsx("button", { className: "icon-button confirm-close", "aria-label": "Fechar", onClick: onCancel, children: _jsx(X, { size: 19 }) }), _jsx("div", { className: "confirm-icon", children: _jsx(AlertTriangle, { size: 22 }) }), _jsx("span", { className: "eyebrow", children: "CONFIRMA\u00C7\u00C3O" }), _jsx("h2", { id: "confirm-title", children: title }), _jsx("p", { children: description }), _jsxs("div", { className: "modal-actions", children: [_jsx("button", { className: "button button-quiet", onClick: onCancel, children: "Voltar" }), _jsx("button", { className: "button button-danger", onClick: onConfirm, children: confirmLabel })] })] }) });
+}

@@ -1,0 +1,29 @@
+{
+  "name": "hestia-condominio",
+  "version": "0.2.0",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000",
+    "build": "vite build",
+    "preview": "vite preview --port 3000",
+    "setup:api": "node scripts/hestia.mjs setup",
+    "dev:api": "node scripts/hestia.mjs api",
+    "db:migrate": "node scripts/hestia.mjs migrate",
+    "db:backup": "node scripts/hestia.mjs backup",
+    "test": "node scripts/hestia.mjs test"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.7.2",
+    "vite": "^7.0.0"
+  }
+}

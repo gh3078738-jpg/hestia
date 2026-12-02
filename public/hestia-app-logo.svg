@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Héstia">
+  <rect width="512" height="512" rx="116" fill="#F8F7F2"/>
+  <path d="M112 370V239c0-81 64-147 144-147s144 66 144 147v131" fill="none" stroke="#702C40" stroke-width="22" stroke-linecap="round"/>
+  <path d="M174 370V251c0-47 36-86 82-86s82 39 82 86v119" fill="none" stroke="#702C40" stroke-width="16" stroke-linecap="round"/>
+  <path d="M220 370V276c0-20 16-37 36-37s36 17 36 37v94" fill="none" stroke="#702C40" stroke-width="13" stroke-linecap="round"/>
+  <circle cx="328" cy="286" r="11" fill="#C7A777"/>
+  <path d="M102 388h308" fill="none" stroke="#C7A777" stroke-width="9" stroke-linecap="round"/>
+</svg>

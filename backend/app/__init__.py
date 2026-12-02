@@ -1,0 +1,1 @@
+"""HÉSTIA FastAPI backend."""
